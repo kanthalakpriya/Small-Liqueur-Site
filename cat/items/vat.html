@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: gainsboro;
+        }
+        
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .product-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+        
+        .product-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .product-price {
+            font-size: 20px;
+            color: navy;
+            margin-bottom: 15px;
+        }
+        
+        .product-description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e67e22;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="png/vat.png" alt="Ceylon Arrack Miniature" class="product-image">
+        <div class="product-title">VAT 69</div>
+        <div class="product-price">LKR  11 200.00</div>
+        <div class="product-description">
+            <b>VOL 40 % | 750 l</b>
+            <p style="text-align: justify;">Vat 69 is a blended Scotch whisky, produced by Diageo, known for its balanced flavor and accessibility, and is made from a blend of about 40 malt and grain whiskies, with a history dating back to 1882. <br>
+                Here's a more detailed description: <br>
+                
+                    Origin and History: <br>
+                    Vat 69 was founded in 1882 by William Sanderson, and the name comes from the cask number (or "vat") chosen by a group of blenders and friends as representing the ideal Scotch whisky blend.  <br>
+                
+                Production: <br>
+                It's a blended Scotch whisky, meaning it's a blend of various malt and grain whiskies, not a single-malt whisky. <br> 
+                Flavor Profile: <br>
+                Vat 69 is known for its balanced flavor profile, with notes of malt, light accents of dried fruit, grains, vanilla, and a light spiciness, offering a smooth and lingering finish.  <br>
+                Versatility: <br>
+                It's a versatile whisky, enjoyed neat, on the rocks, or as a base for cocktails. <br> 
+                Popular Culture: <br>
+                Vat 69 has been featured in popular culture, including the mini-series Band of Brothers and Ernest Shackleton's Antarctic Expedition.  <br>
+                Awards: <br>
+                The whisky won a silver medal in the 2015 Scotch Whisky Masters.</p>
+        </div>
+        <button class="buy-button" onclick="showAlert()"><a href="form/form.html">Buy Now</a></button>
+    </div>
+    <script>
+        function showAlert() {
+            alert("Add To Cart Successfully.");
+        }
+    </script>
+</body>
+
+</html>

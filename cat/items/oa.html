@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: gainsboro;
+        }
+        
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .product-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+        
+        .product-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .product-price {
+            font-size: 20px;
+            color: navy;
+            margin-bottom: 15px;
+        }
+        
+        .product-description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e67e22;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="png/oa.png" alt="Ceylon Arrack Miniature" class="product-image">
+        <div class="product-title">Old Arrak</div>
+        <div class="product-price">LKR  4340.00</div>
+        <div class="product-description">
+            <b>VOL 33.5 % | 750 ml</b>
+            <p style="text-align: justify;">Old Arrack is a Sri Lankan distilled spirit, traditionally made from fermented coconut sap and aged in wooden casks, known for its rich, complex flavor with notes of coconut, vanilla, and oak.<br> 
+                Here's a more detailed description:<br>
+                
+                    Origin and Production:<br>
+                    Old Arrack is a Sri Lankan classic, distilled and aged to perfection by master blenders. It's a distilled spirit made from fermented coconut sap. <br>
+                
+                Aged in Halmilla Vats:<br>
+                Some brands, like Old Reserve, are aged in Halmilla vats, which are unique to the region and critical in the production of premium arrack. <br>
+                Flavor Profile:<br>
+                Old Arrack has a rich, complex flavor with notes of coconut, vanilla, and oak. It is known for its smooth and balanced nose and rich, complex flavors. <br>
+                Popular Brands:<br>
+                Some popular brands of Old Arrack include Rockland Old Arrack Original and Rockland Old Arrack Extra Strong. <br>
+                How to Enjoy:<br>
+                Old Arrack can be enjoyed neat, on the rocks, or in cocktails. <br>
+                Signature Serve:<br>
+                A signature serve for Old Arrack includes Extra Strong Old Arrack, king coconut water, lime juice, and sugar syrup. <br>
+                History and Tradition:<br>
+                Old Arrack has a long history in Sri Lanka, with some versions claiming it's been crafted by master blenders for four generations. </p>
+        </div>
+        <button class="buy-button" onclick="showAlert()"><a href="form/form.html">Buy Now</a></button>
+    </div>
+    <script>
+        function showAlert() {
+            alert("Add To Cart Successfully.");
+        }
+    </script>
+</body>
+
+</html>

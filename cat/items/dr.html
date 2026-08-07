@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: gainsboro;
+        }
+        
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .product-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+        
+        .product-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .product-price {
+            font-size: 20px;
+            color: navy;
+            margin-bottom: 15px;
+        }
+        
+        .product-description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e67e22;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="png/dr.png" alt="Ceylon Arrack Miniature" class="product-image">
+        <div class="product-title">Dark Rum</div>
+        <div class="product-price">LKR  21 600.00</div>
+        <div class="product-description">
+            <b>VOL 40 % | 750 ml</b>
+            <p style="text-align: justify;">Dark rum, often aged in oak barrels for a longer period than light rum, is characterized by its rich, dark color and complex flavor profile, featuring notes of molasses, caramel, and spices. <br>
+                Here's a more detailed description:<br>
+                Flavor and Aroma:<br>
+                
+                    Rich and Complex: Dark rum is known for its full-bodied taste and aromatic complexity.<br> 
+                
+                Molasses and Caramel: Molasses, a byproduct of sugarcane, contributes to the characteristic rich, sweet, and sometimes smoky flavors. <br>
+                Spices: Dark rum can also exhibit notes of spices like cinnamon, nutmeg, and even hints of dried fruit. <br>
+                Oak Barrel Influence: The aging process in oak barrels imparts flavors like vanilla, toffee, and brown sugar. <br>
+                Smoky Undertone: Some dark rums may have a subtle smoky undertone. <br>
+                
+                Appearance:<br>
+                
+                    Dark Color:<br>
+                    Dark rum gets its color from the aging process in oak barrels, which can also be enhanced by the addition of molasses or caramel coloring. <br>
+                
+                Variations:<br>
+                Dark rums can range in color from golden to dark brown or even black, depending on the aging process and the addition of molasses or caramel. <br>
+                
+                Production:<br>
+                
+                    Molasses-Based:<br>
+                    Dark rum is typically made from molasses, a byproduct of sugarcane refining.<br> 
+                
+                Aging:<br>
+                Dark rums are generally aged longer than light rums, often in charred oak barrels, which contributes to their darker color and richer flavor. <br>
+                Additives:<br>
+                Some dark rums may have added molasses or caramel for color and flavor, while others are aged for a longer period to achieve their darker hue.<br> 
+                
+                Versatility:<br>
+                
+                    Sipping: Dark rum can be enjoyed neat, on the rocks, or with a splash of water. <br>
+                
+                Mixing: Dark rum is a versatile ingredient in cocktails, particularly in classic drinks like the Dark 'n' Stormy, Mai Tai, and even holiday eggnog</p>
+        </div>
+        <button class="buy-button" onclick="showAlert()"><a href="form/form.html">Buy Now</a></button>
+    </div>
+    <script>
+        function showAlert() {
+            alert("Add To Cart Successfully.");
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: gainsboro;
+        }
+        
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .product-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+        
+        .product-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .product-price {
+            font-size: 20px;
+            color: navy;
+            margin-bottom: 15px;
+        }
+        
+        .product-description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e67e22;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="png/bacadi.png" alt="Ceylon Arrack Miniature" class="product-image">
+        <div class="product-title">Black By Bacardi</div>
+        <div class="product-price">LKR 5800.00</div>
+        <div class="product-description">
+            <b>VOL 40% | 750 ml</b>
+            <p style="text-align: justify;">Bacardi Black, also known as Carta Negra, is a medium-bodied, dark rum known for its rich, robust flavors, often described as having notes of sweet tropical fruit, buttery caramel, vanilla, and smoky licorice, developed through aging in heavily charred oak barrels. <br>
+                Here's a more detailed description:<br>
+                
+                    Type: A medium-bodied, dark rum. <br>
+                
+                Flavor Profile:<br>
+                
+                    Sweet, tropical fruit <br>
+                
+                Buttery caramel <br>
+                Vanilla <br>
+                Smoky licorice <br>
+                Molasses <br>
+                Caramel <br>
+                Smoky oak finish <br>
+                
+                Aged: Rums are aged for up to 3 years in heavily charred oak barrels. <br>
+                Color: Dark in color, with a black appearance. <br>
+                Other names: Bacardi Black is also known as Bacardi Carta Negra. <br>
+                How to enjoy: It can be enjoyed neat, on the rocks, or in cocktails like Tormenta Negra or Rum Punch. <br>
+                Ingredients: Made from fermented molasses. <br>
+                Distinguishing Features: The rich, dark flavors develop in heavily charred oak barrels and are shaped through a secret blend of charcoals<br>
+</p>
+        </div>
+        <button class="buy-button" onclick="showAlert()"><a href="form/form.html">Buy Now</a></button>
+    </div>
+    <script>
+        function showAlert() {
+            alert("Add To Cart Successfully.");
+        }
+    </script>
+</body>
+
+</html>

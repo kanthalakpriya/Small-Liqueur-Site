@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: gainsboro;
+        }
+        
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .product-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+        
+        .product-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .product-price {
+            font-size: 20px;
+            color: navy;
+            margin-bottom: 15px;
+        }
+        
+        .product-description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e67e22;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="png/Glen.png" alt="Ceylon Arrack Miniature" class="product-image">
+        <div class="product-title">Glenfiddich</div>
+        <div class="product-price">LKR  29 950.00</div>
+        <div class="product-description">
+            <b>VOL 40 % | 1 l</b>
+            <p style="text-align: justify;">Glenfiddich is a renowned Speyside single malt Scotch whisky distillery, founded in 1887 by William Grant, and known for its family ownership and the "best dram in the valley" philosophy. <br>
+                Here's a more detailed description: <br>
+                
+                    History and Ownership: <br>
+                    William Grant founded Glenfiddich in 1887, with the goal of creating "the best dram in the valley". Today, it remains one of the few family-owned independent producers of single malt Scotch whisky, with the Grant family still involved in its ownership and management.  <br>
+                
+                Location: <br>
+                The distillery is located in Dufftown, Speyside, Scotland, a region famous for its concentration of distilleries.  <br>
+                Distillation Process: <br>
+                Glenfiddich is a single malt Scotch whisky, meaning it's distilled at a single distillery using a pot still distillation process and made from malted barley. <br> 
+                Maturity and Flavor: <br>
+                Glenfiddich whiskies are matured in a variety of oak casks, including American bourbon and Spanish sherry, which contribute to their distinctive flavors. They are also known for their "marrying" process in oak marrying tuns, which helps to unify the flavors.  <br>
+                Popularity and Awards: <br>
+                Glenfiddich is one of the most popular and awarded single malt Scotch whiskies in the world. <br> 
+                Tasting Notes: <br>
+                Glenfiddich 12 year old is known for its fresh and fruity notes with a hint of pear, developing into butterscotch, cream, malt, and subtle oak flavors. <br> 
+                Tourism: <br>
+                Glenfiddich is part of Scotland's Malt Whisky Trail, a tourism initiative featuring working Speyside distilleries. <br> 
+                </p>
+        </div>
+        <button class="buy-button" onclick="showAlert()"><a href="form/form.html">Buy Now</a></button>
+    </div>
+    <script>
+        function showAlert() {
+            alert("Add To Cart Successfully.");
+        }
+    </script>
+</body>
+
+</html>

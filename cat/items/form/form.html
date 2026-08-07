@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+             background-image: url('l1.webp');
+        }
+        .container {
+            width: 50%;
+            margin: 50px auto;
+            padding: 20px;
+            background-color:transparent;
+            backdrop-filter:blur(100px);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            text-align: center;
+            color: white;
+        }
+        label {
+            font-size: 14px;
+            color: white;
+            display: block;
+            margin: 10px 0 5px;
+        }
+        input[type="text"], input[type="email"], input[type="number"], textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        textarea {
+            resize: vertical;
+        }
+        .order-btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .order-btn:hover {
+            background-color: #45a049;
+        }
+        .error {
+            color: red;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Customer Order Form</h2>
+        <form id="orderForm">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="address">Shipping Address</label>
+            <textarea id="address" name="address" rows="4" required></textarea>
+
+
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" name="quantity" min="1" required>
+
+   
+            <label for="phone">Phone Number</label>
+            <input type="text" id="phone" name="phone">
+
+
+            <div id="error-message" class="error"></div>
+
+ 
+            <button type="button" class="order-btn" onclick="submitOrder()">Submit Order</button>
+        </form>
+    </div>
+
+    <script>
+
+        function submitOrder() {
+
+            document.getElementById('error-message').textContent = '';
+
+
+            var name = document.getElementById('name').value;
+            var email = document.getElementById('email').value;
+            var address = document.getElementById('address').value;
+            
+            var quantity = document.getElementById('quantity').value;
+            var phone = document.getElementById('phone').value;
+
+
+            if (name === '' || email === '' || address === '' || quantity === '') {
+                document.getElementById('error-message').textContent = 'Please fill out all required fields.';
+                return;
+            }
+
+           
+            if (isNaN(quantity) || quantity <= 0) {
+                document.getElementById('error-message').textContent = 'Quantity must be a valid positive number.';
+                return;
+            }
+
+            
+            alert('Order placed successfully!\n\n' +
+                  'Name: ' + name + '\n' +
+                  'Email: ' + email + '\n' +
+                  'Address: ' + address + '\n' +
+                  'Quantity: ' + quantity + '\n' +
+                  'Phone: ' + phone);
+        }
+    </script>
+
+</body>
+</html>
+

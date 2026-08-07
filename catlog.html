@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            background-image: url(cat/catlog/8.jpeg);
+            backdrop-filter: blur(5px);
+        }
+        header {
+    /*background:linear-gradient(to bottom,#581845 0%,#42278c 100%);*/
+    padding:0px 0;
+    text-align: center;
+    background: transparent;
+    color: whitesmoke;
+    
+}
+
+header .logo h1 {
+    margin left:0px ;
+    margin-right: 90px;
+    font-family:'poppins';
+
+
+
+}
+#logo1{
+    width: 100px;
+    height: 100px;
+    float: left;
+    margin-left:140px;
+    /*margin-top: 65px;*/
+    margin-right: 0px;
+    cursor: pointer;
+    border-radius: 30px;
+    
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color:#e2ed6d;
+    text-decoration: none;
+    font-size: larger;
+}
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-size: 2em;
+            color: white;
+            font-weight:bold;
+            text-shadow:5px 5px 5px black;
+
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .category {
+            background-color:gray;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            padding: 15px;
+        }
+        .category:hover {
+            background-color:gray;
+            border: 4px solid #ddd;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 15px 15px 15px ;
+            text-align: center;
+            padding: 20px;
+        }
+        .category h2 {
+            font-size: 1.2em;
+            margin: 0;
+            font-weight:bold;
+            color:white;
+            text-align: center;
+            justify-content: center;
+            text-shadow:3px 3px 3px gray;
+        }
+        .category p {
+            font-size: 1em;
+            color: #555;
+        }
+        .category img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        .im{
+            height: 300px;
+        }
+        .search{
+            float:right;
+            margin: 0px;
+            padding: 0px 0px;
+        }
+
+    </style>
+</head>
+<body >
+    <header>
+        <img id="logo1" src="Home/logo1.jpg" alt="cognac">
+        <div class="logo">
+            <h1 style="font-size: 80px;">Liquor World of Team Ballantine</h1>
+        </div>
+        <nav>
+            <ul>
+                <li style="font-weight: bold;"><a href="home.html">Home</a></li>
+                <li style="font-weight: bold;"><a href="catlog.html">Categories</a></li>
+                <li style="font-weight: bold;"><a href="Liquor.html">Contact</a></li>
+                <li style="font-weight: bold;"><a href="allprodect.html">All Products</a></li>
+                <li style="font-weight: bold;"><a href="loging page.html">User Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="header">
+            <h1>Explore Our Categories</h1>
+        </div>
+        <div class="grid">
+            <div class="category" style="background-image: url(cat/catlog/5.jpeg);">
+                <a href="cat/arrak.html"><img src="cat/catlog/5.jpeg"  alt="Category 1" height="100%" ></a>
+                <h2>ARRACK</h2>
+            </div>
+            
+            <div class="category"style="background-image: url(cat/catlog/3.jpeg);">
+                <a href="cat/dark rum.html"><img src="cat/catlog/3.jpeg"alt="Category 2"></a>
+                <h2>RUM</h2>
+            </div>
+           
+            <div class="category"style="background-image: url(cat/catlog/4.jpeg);">
+                 <a href="cat/vodka.html"><img src="cat/catlog/4.jpeg" alt="Category 3"></a>
+                <h2>VODKA</h2>
+            </div>
+           
+            <div class="category"style="background-image: url(cat/catlog/6.jpeg);">
+                 <a href="cat/whisky.html"><img src="cat/catlog/6.jpeg" alt="Category 4"></a>
+                <h2>WISKEY</h2>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: gainsboro;
+        }
+        
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .product-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+        
+        .product-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .product-price {
+            font-size: 20px;
+            color: navy;
+            margin-bottom: 15px;
+        }
+        
+        .product-description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e67e22;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="png/cm.png" alt="Ceylon Arrack Miniature" class="product-image">
+        <div class="product-title">Captain Morgan</div>
+        <div class="product-price">LKR 9 350.00</div>
+        <div class="product-description">
+            <b>VOL 40 % | 750 ml</b>
+            <p style="text-align: justify;">Captain Morgan is a popular brand of flavored rums, including spiced and dark rums, known for its iconic pirate captain logo and a range of flavors, produced by Diageo and named after the 17th-century Welsh privateer Sir Henry Morgan. <br>
+                Here's a more detailed description:<br>
+                Key Features:<br>
+                
+                    Brand:<br>
+                    Captain Morgan is a brand of flavored rums, including spiced and dark rums, produced by Diageo.<br> 
+                
+                Origin:<br>
+                The brand originated in Jamaica and is named after the 17th-century Welsh privateer Sir Henry Morgan.<br> 
+                Flavors:<br>
+                Captain Morgan offers a range of rum varieties, including:<br>
+                
+                    Original Spiced Rum: A spiced rum with notes of vanilla, brown sugar, and warming spices.<br> 
+                
+                Dark Rum: A darker, bolder spiced rum with flavors of rich caramel, aged oak, sweet dark brown sugar, toffee, and ripe banana. <br>
+                White Rum: A crisp, clean, and refreshing rum. <br>
+                Black Spiced Rum: A dark spiced rum. <br>
+                Spiced Gold: A spiced rum with a taste of vanilla and brown sugar. <br>
+                
+                Iconic Symbol:<br>
+                The brand is known for its iconic pirate captain logo, a symbol of the brand's adventurous and seafaring heritage. <br>
+                Popularity:<br>
+                Captain Morgan is one of the most popular rum brands in the world, enjoyed by consumers globally. <br>
+                Production:<br>
+                The production of Captain Morgan has been moved to the U.S. Virgin Islands</p>
+        </div>
+        <button class="buy-button" onclick="showAlert()"><a href="form/form.html">Buy Now</a></button>
+    </div>
+    <script>
+        function showAlert() {
+            alert("Add To Cart Successfully.");
+        }
+    </script>
+</body>
+
+</html>

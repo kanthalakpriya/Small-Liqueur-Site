@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: gainsboro;
+        }
+        
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .product-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+        
+        .product-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .product-price {
+            font-size: 20px;
+            color: navy;
+            margin-bottom: 15px;
+        }
+        
+        .product-description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e67e22;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="png/smirnoff.png" alt="Ceylon Arrack Miniature" class="product-image">
+        <div class="product-title">smirnoff</div>
+        <div class="product-price">LKR  7200.00</div>
+        <div class="product-description">
+            <b>VOL 40 % | 750 ml</b>
+            <p style="text-align: justify;">Smirnoff is the world's best-selling vodka brand, known for its smooth, clean taste and affordability, with a history dating back to 1864 in Moscow. <br>
+                Here's a more detailed description:<br>
+                
+                    History and Origin:<br>
+                    Founded by Pyotr Smirnov in Moscow in 1864, Smirnoff's vodka distillery became a prominent brand, and later, Vladimir Smirnoff, a descendant of Pyotr Smirnov, re-established the brand in Europe after the Russian Revolution. <br>
+                
+                Production:<br>
+                Smirnoff vodka is known for its triple distillation process from different grains and ten stages of filtration. <br>
+                Flavor Profile:<br>
+                Smirnoff vodka is characterized by its pure, clean, and ultra-smooth taste, with a robust flavor and a dry finish. <br>
+                Popularity:<br>
+                Smirnoff is a globally recognized and popular vodka brand, known for being affordable and accessible to a wide audience.<br> 
+                Varieties:<br>
+                Besides the classic Smirnoff Red, there are various flavored and other types of Smirnoff products, including Smirnoff Ice, a popular vodka-based cooler. <br>
+                Cocktails:<br>
+                Smirnoff vodka is a popular base for various cocktails, such as Moscow Mule, Cosmopolitan, and Bloody Mary</p>
+        </div>
+        <button class="buy-button" onclick="showAlert()"><a href="form/form.html">Buy Now</a></button>
+    </div>
+    <script>
+        function showAlert() {
+            alert("Add To Cart Successfully.");
+        }
+    </script>
+</body>
+
+</html>

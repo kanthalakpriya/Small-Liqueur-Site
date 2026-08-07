@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquor World </title>
+    <link rel="stylesheet" href="Liquor.css">
+</head>
+<body>
+    <header>
+        <img id="logo1" src="Home/logo1.jpg" alt="cognac">
+        <div class="logo">
+            <h1 style="font-size: 80px;">Liquor World of Team Ballantine</h1>
+            <video autoplay loop muted playsinline class="bg-video">
+                <source src="Home/back.mp4" type="video/mp4">      
+            </video>
+        </div>
+        <nav>
+            <ul>
+                <li style="font-weight: bold;"><a href="home.html">Home</a></li>
+                <li style="font-weight: bold;"><a href="catlog.html">Categories</a></li>
+                <li style="font-weight: bold;"><a href="Contact.html">Contact</a></li>
+                <li style="font-weight: bold;"><a href="allprodect.html">All Products</a></li>
+                <li style="font-weight: bold;"><a href="loging page.html">User Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 style="color: white; font-family: Times New Roman;">Welcome to Liquor World</h2>
+            <p style="color: white;">Discover the finest selection of spirits from around the globe.</p>
+            <button class="btn" onclick="exploreProducts()"><a href="Shop.html">Explore Our Products</a></button>
+        </div>
+    </section>
+
+    <section id="products" class="products">
+        <h2>About Us</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="Home/Bar3.jpg" alt="Whiskey">
+                <h3>Our Products
+                </h3>
+                <p>Our liquor website offers a premium selection of spirits, wines, and beers from around the world. Whether you're looking for whiskey, vodka, rum, or fine wine, we provide top-quality brands at competitive prices. Enjoy easy browsing, secure checkout, and fast delivery to elevate your drinking experience. Cheers!</p>
+            </div>
+            <div class="product-card">
+                <img src="Home/ball.png" alt="Vodka">
+                <h3>Our Liquors</h3>
+                <p>"Raise Your Spirits, Elevate Your Moments!".</p>
+            </div>
+            <div class="product-card">
+                <img src="Home/bar2rr.png" alt="Rum">
+                <h3>Our Experience</h3>
+                <p>Our liquor website delivers a seamless shopping experience with an intuitive interface, detailed product descriptions, and secure payment options. Easily explore top brands, discover new favorites, and enjoy hassle-free checkout. With fast delivery and excellent customer support, we make buying premium spirits, wines, and beers convenient and enjoyable. Cheers!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 style="color: aliceblue;">Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p text align="center">&copy; Team Ballantine.<br>All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

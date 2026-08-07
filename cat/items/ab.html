@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: gainsboro;
+        }
+        
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .product-image {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+        
+        .product-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .product-price {
+            font-size: 20px;
+            color: navy;
+            margin-bottom: 15px;
+        }
+        
+        .product-description {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        
+        .buy-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #e67e22;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="png/ab.png" alt="Ceylon Arrack Miniature" class="product-image">
+        <div class="product-title">Absolute Vodka</div>
+        <div class="product-price">LKR 15 350.00</div>
+        <div class="product-description">
+            <b>VOL 40% | 750 ml</b>
+            <p style="text-align: justify;">Absolut Vodka, a Swedish vodka, is known for its crisp, clean flavor profile, smooth texture, and versatility, making it a popular choice for cocktails and sipping neat. 
+                <br>Here's a more detailed description:
+                
+                    Origin and Production:<br>
+                    Absolut Vodka is a Swedish vodka made exclusively from natural ingredients, without any added sugar. <br>
+                
+                Flavor Profile:<br>
+                It has a rich, full-bodied, and complex taste, yet smooth and mellow, with a distinct grainy character and a hint of dried fruit. <br>
+                Versatility:<br>
+                Absolut Vodka is known for its versatility, pairing well with a wide variety of mixers and cocktails, from Cosmopolitans to Bloody Marys. <br>
+                Flavored Variations:<br>
+                Absolut offers a range of flavored vodkas, such as Absolut Citron (lemon-flavored) and Absolut Peppar (spicy), which enhance cocktails and offer unique flavor profiles. <br>
+                Absolut Citron:<br>
+                This lemon-flavored vodka is made with natural ingredients, and no added sugar, and has a fresh fruity lemon and lime character with a note of lemon peel. <br>
+                Absolut Peppar:<br>
+                This spicy vodka was the first flavored vodka in the Absolut family, and has a distinct character of green bell, chili, and jalapeño pepper. <br>
+                Absolut 100:<br>
+                The exclusive, limited edition of Absolut 100, with an alcohol content of 50% by volume, stands out from classic vodkas with its modern, black design<br>
+</p>
+        </div>
+        <button class="buy-button" onclick="showAlert()"><a href="form/form.html">Buy Now</a></button>
+    </div>
+    <script>
+        function showAlert() {
+            alert("Add To Cart Successfully.");
+        }
+    </script>
+</body>
+
+</html>

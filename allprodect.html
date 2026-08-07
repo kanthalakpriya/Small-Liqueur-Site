@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop </title>
+    <style>
+        body{
+            background-image: url(product/BG/back3.jpeg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            backdrop-filter:blur(2px);
+        }
+        header {
+    /*background:linear-gradient(to bottom,#581845 0%,#42278c 100%);*/
+    padding:0px 0;
+    text-align: center;
+    background: transparent;
+    color: whitesmoke;
+    
+}
+
+header .logo h1 {
+    margin left:0px ;
+    margin-right: 90px;
+    font-family:'poppins';
+
+
+
+}
+#logo1{
+    width: 100px;
+    height: 100px;
+    float: left;
+    margin-left:140px;
+    /*margin-top: 65px;*/
+    margin-right: 0px;
+    cursor: pointer;
+    border-radius: 30px;
+    
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+    font-size: larger;
+    font-weight: bold;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+        .container {
+            text-align: center;
+            padding: 20px 20px;
+            display: flex;
+        }
+        
+        .card {
+            width: 200px;
+            height: 300px;
+            perspective: 1000px;
+            margin: 20px auto;
+        }
+        
+        .card-inner {
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transition: transform 0.6s;
+        }
+        
+        .card:hover .card-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .card-front,
+        .card-back {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            backface-visibility: hidden;
+            border-radius: 10px;
+            box-shadow: 0 10px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .card-front {
+            background: url('https://via.placeholder.com/300x400') no-repeat center/cover;
+        }
+        
+        .card-back {
+            background-color:rgba(112, 159, 150, 0.4);
+            transform: rotateY(180deg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+        
+        .button {
+            background-color: #d4af37;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            margin-top: 10px;
+            border-radius: 5px;
+            transition: 0.3s ease;
+        }
+        
+        .button:hover {
+            background-color: #b08e30;
+        }
+        
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <img id="logo1" src="Home/logo1.jpg" alt="cognac">
+        <div class="logo">
+            <h1 style="font-size: 80px;">Liquor World of Team Ballantine</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="catlog.html">Categories</a></li>
+                <li><a href="Liquor.html">Contact</a></li>
+                <li><a href="allprodect.html">All Products</a></li>
+                <li><a href="loging page.html">User Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/esp.png); width: 200; height: 300;" style="background-repeat: no-repeat;"></div>
+                <div class="card-back">
+                    <h2>Extra Special Arrak</h2>
+                    <p>LKR 3680.00<br>33.5 %<br>Arrak<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/esp.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/gc.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Governers Choice</h2>
+                    <p>LKR 4000.00<br>33.5 %<br>Arrak<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/gc.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/vat.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>VAT 69</h2>
+                    <p>LKR 11 200.00<br>40 %<br>Whisky<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/vat.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/red.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Red Rum</h2>
+                    <p>LKR 5800.00<br>40 %<br>Dark Rum<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/red.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/chivas.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Chivas Regal</h2>
+                    <p>LKR 31 000.00<br>40 %<br>Whisky<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/chivas.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/bal.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Ballantines</h2>
+                    <p>LKR 20 000.00<br>40 %<br>Whisky<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/bal.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/bacadi.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Black By Bacardi</h2>
+                    <p>LKR 5800.00<br>40 %<br>Dark Rum<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/bacadi.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/ab.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Absolut Vodka</h2>
+                    <p>LKR 15 350.00<br>40 %<br>Vodka<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/ab.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/bl.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Black Label</h2>
+                    <p>LKR 3700.00<br>33.5 %<br>Arrak<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/bl.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/oa.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Old Arrak</h2>
+                    <p>LKR 4340.00<br>33 %<br>Arrak<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/oa.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/or.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Old Reserve</h2>
+                    <p>LKR 4800.00<br>34 %<br>Arrak<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/or.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/palms.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Palms</h2>
+                    <p>LKR 24 600.00<br>34 %<br>Arrak<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/palms.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/rl.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Red Label</h2>
+                    <p>LKR 4200.00<br>43 %<br>Arrak<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/rl.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/va.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>VA Black</h2>
+                    <p>LKR 4800.00<br>33 %<br>Arrak<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/va.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/Glen.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Glenfiddich</h2>
+                    <p>LKR 29 950.00<br>40 %<br>Whisky<br> 1 l</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/Glen.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/jack.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Jack Daniels</h2>
+                    <p>LKR 18 950.00<br>40 %<br>Whisky<br>1 l</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/jack.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/mon.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Monkey Shoulder</h2>
+                    <p>LKR 22 000.00<br>40 %<br>Whisky<br>1 l</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/mon.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/nest.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Nestville</h2>
+                    <p>LKR 31 250.00<br>40 %<br>Whisky<br>1 l</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/nest.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/Sig.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Signature</h2>
+                    <p>LKR 22 000.00<br>40 %<br>Whisky<br> 1 l</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/Sig.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/bw.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Bacardi White Rum</h2>
+                    <p>LKR 6400.00<br>40 %<br>Rum<br>1 l</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/bw.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/cm.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Captain Morgan</h2>
+                    <p>LKR 9350.00<br>40 %<br>Dark Rum<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/cm.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/dr.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Dark Rum</h2>
+                    <p>LKR 21 600.00<br>40 %<br>Rum<br>750ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/dr.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/sky.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>Sky Vodka</h2>
+                    <p>LKR 16 650.00<br>40 %<br>Vodka<br> 1 l</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/sky.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front" style="background-image: url(product/png/smirnoff.png);  width: 200; height: 300;"></div>
+                <div class="card-back">
+                    <h2>smirnoff</h2>
+                    <p>LKR 7200.00<br>40 %<br>Vodka<br>750 ml</p>
+                    <button class="button" onclick="showAlert()"><a href="cat/items/smirnoff.html">More Info</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+        /* function showAlert() {
+                                                                                                            alert("You must be 21+ to purchase liquor.");
+                                                                                                        }
+
+                                                                                                        gsap.from("nav a", {
+                                                                                                            opacity: 0,
+                                                                                                            y: -20,
+                                                                                                            duration: 1,
+                                                                                                            stagger: 0.2
+                                                                                                        });
+                                                                                                        gsap.from("#header", {
+                                                                                                            opacity: 0,
+                                                                                                            y: -50,
+                                                                                                            duration: 1
+                                                                                                        });*/
+    </script>
+</body>
+
+</html>
